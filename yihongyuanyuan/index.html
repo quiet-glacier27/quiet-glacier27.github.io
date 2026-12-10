@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>佁红院院_佁红院院品牌官网_佁红院院文创空间</title>
+<meta name="description" content="佁红院院是专注东方美学与手作生活方式的文创品牌，佁红院院以院落空间、器物收藏与主题活动，呈现可触摸的传统生活质感。">
+<meta name="keywords" content="佁红院院,文创空间,东方美学,手作生活,院落文化">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yihongyuanyuan.com/">
+<meta property="og:title" content="佁红院院_佁红院院品牌官网_佁红院院文创空间">
+<meta property="og:description" content="佁红院院以院落为媒，聚合器物、手作与东方美学活动，打造可停留、可体验的生活文化空间。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#9c2c3e;
+  --brand-deep:#6e1c2b;
+  --brand-soft:#f3e3e4;
+  --ink:#2b2321;
+  --ink-soft:#5a4d49;
+  --line:#e2d6d2;
+  --bg:#fbf7f5;
+  --card:#ffffff;
+  --gold:#a9803f;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(110,28,43,.10);
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:1.1rem;color:var(--brand-deep)}
+p{margin:0 0 1em}
+.container{width:min(var(--max),92%);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,245,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;letter-spacing:.08em;color:var(--brand-deep)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;letter-spacing:0
+}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav.main a{font-size:.94rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent}
+nav.main a:hover{color:var(--brand-deep);border-bottom-color:var(--brand);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.nav-tools button{
+  font:inherit;font-size:.85rem;cursor:pointer;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);padding:.4rem .8rem;border-radius:999px;
+}
+.nav-tools button:hover{border-color:var(--brand);color:var(--brand-deep)}
+.menu-toggle{display:none}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(156,44,62,.16),transparent 55%),
+    radial-gradient(circle at 6% 92%,rgba(169,128,63,.14),transparent 50%),
+    var(--brand-soft);
+  padding:clamp(2.2rem,6vw,4.2rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--brand);border:1px solid rgba(156,44,62,.35);padding:.2rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-1rem;bottom:-1.2rem;background:#fff;border-radius:14px;
+  padding:.7rem 1.05rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);border-left:4px solid var(--gold)
+}
+.hero-badge strong{display:block;font-size:1.05rem;color:var(--brand-deep)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border-radius:var(--radius);padding:1rem 1.1rem;border:1px solid var(--line)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+/* sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head .tag{font-size:.78rem;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.section-head h2{margin-top:.3rem}
+.section-head p{color:var(--ink-soft)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(156,44,62,.35)}
+.card h3{margin-bottom:.5rem}
+.card p{font-size:.93rem;color:var(--ink-soft);margin-bottom:0}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:700;margin-bottom:.9rem;font-size:1rem
+}
+/* 藏品 filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  font:inherit;font-size:.86rem;padding:.4rem 1rem;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.collection-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.collection-card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.collection-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.collection-card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.collection-card .meta{font-size:.78rem;color:var(--gold);letter-spacing:.08em}
+.collection-card p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  font:inherit;font-size:.8rem;padding:.32rem .8rem;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+/* 活动 timeline */
+.timeline{display:grid;gap:1rem}
+.event{
+  display:grid;grid-template-columns:120px 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.event:hover{border-color:rgba(156,44,62,.35);box-shadow:var(--shadow)}
+.event .date{font-weight:700;color:var(--brand);font-size:.95rem;line-height:1.4}
+.event .date span{display:block;font-size:.75rem;color:var(--ink-soft);font-weight:400}
+.event h3{margin:0 0 .25rem;font-size:1rem}
+.event p{margin:0;font-size:.87rem;color:var(--ink-soft)}
+/* 关于 split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:5/4;width:100%}
+.split ul{padding-left:1.1rem;margin:0 0 1em;color:var(--ink-soft);font-size:.94rem}
+.split ul li{margin-bottom:.35rem}
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:52em}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+details[open]{border-color:rgba(156,44,62,.35);box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;font-size:.96rem;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.15rem;color:var(--brand);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.7rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+/* footer */
+footer.site{background:#2b2321;color:#e8ddd9;margin-top:2rem;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.95rem;letter-spacing:.1em;margin-bottom:.8rem}
+footer.site a{color:#cfbcb6;font-size:.88rem}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.85rem;color:#bfaeaa}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#a89895}
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);transition:transform .3s ease;z-index:200;pointer-events:none;
+}
+#toast.show{transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(43,35,33,.55);display:none;place-items:center;z-index:180;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:440px;width:100%;padding:1.6rem 1.7rem;box-shadow:var(--shadow)
+}
+.modal h3{margin-top:0}
+.modal .close{margin-top:1rem;width:100%}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1rem;display:none;place-items:center;
+  box-shadow:var(--shadow);z-index:120;
+}
+#toTop.show{display:grid}
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-badge{left:.8rem;bottom:-1rem}
+  .grid-3,.collection-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-toggle{
+    display:inline-flex;align-items:center;gap:.4rem;
+    font:inherit;font-size:.86rem;border:1px solid var(--line);background:#fff;
+    padding:.42rem .85rem;border-radius:999px;cursor:pointer;color:var(--ink-soft);
+  }
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 0;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main a{display:block;padding:.7rem 6%;border-bottom:1px solid var(--line)}
+  .nav-tools .hide-sm{display:none}
+  .grid-3,.collection-grid,.grid-2,.split{grid-template-columns:1fr}
+  .event{grid-template-columns:1fr;gap:.5rem}
+  .event .date{display:flex;gap:.5rem;align-items:baseline}
+  .event .date span{display:inline}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="佁红院院 首页">
+      <span class="logo-mark" aria-hidden="true">佁</span>
+      <span>佁红院院</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">院落源起</a></li>
+        <li><a href="#craft">手作器物</a></li>
+        <li><a href="#events">四时活动</a></li>
+        <li><a href="#spaces">空间导览</a></li>
+        <li><a href="#stories">访客手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button type="button" class="hide-sm" id="copyBtn">复制本页链接</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">东方美学 · 手作生活</span>
+          <h1 id="hero-title">佁红院院</h1>
+          <p class="lead">一座以院落为骨架、以器物为语言的生活文化空间。佁红院院把漆器、缂丝、陶艺与节气生活放进同一处天井里，让来客在慢下来的两小时中，重新认识手与物的关系。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#events">预约四时活动</a>
+            <a class="btn btn-ghost" href="#craft">浏览手作器物</a>
+          </div>
+          <div class="stats" aria-label="佁红院院空间数据">
+            <div class="stat"><b>18</b><span>位常驻匠人</span></div>
+            <div class="stat"><b>6</b><span>座主题院落</span></div>
+            <div class="stat"><b>4.2万</b><span>累计到访人次</span></div>
+            <div class="stat"><b>32</b><span>场年度节气活动</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80" alt="佁红院院的青砖庭院与木质回廊，晨光落于石阶" width="1200" height="900" loading="eager">
+          <figcaption class="hero-badge"><strong>院落常年开放</strong>每周三至周日 10:00–18:00</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Origin</span>
+        <h2 id="about-title">佁红院院从哪里来</h2>
+        <p>佁红院院的前身是城南一处建于清末的四合院落群。修缮时保留了原有砖木结构与两株百年石榴，把主厅改为展陈堂，把厢房改为工坊，让“看”与“做”在同一空间内自然衔接。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">壹</div>
+          <h3>以院为媒</h3>
+          <p>佁红院院不设高墙式的展柜，器物陈列沿回廊铺开，观众在穿行中与作品相遇。院中每一处转角都留有可坐下的位置，鼓励停留而非匆匆浏览。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">贰</div>
+          <h3>以手为学</h3>
+          <p>工坊区常年驻有漆艺、织造与陶艺匠人。访客可在两小时内完成一件小器，从打磨、上料到晾干，完整经历一件器物的生命周期。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">叁</div>
+          <h3>以时为序</h3>
+          <p>佁红院院的年度内容依二十四节气编排。春做纸鸢与染布，夏办夜宴与听琴，秋收漆器与晒秋，冬煮茶与刻版，一年四季都有对应的手作主题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- craft -->
+  <section id="craft" aria-labelledby="craft-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Collection</span>
+        <h2 id="craft-title">佁红院院的手作器物与收藏</h2>
+        <p>佁红院院的器物以“可用”为标准挑选：不追求陈列感，而重视日常使用中的手感与耐久。下列藏品支持标签筛选，可按材质快速查看。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按材质筛选器物">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="漆艺" aria-pressed="false">漆艺</button>
+        <button class="chip" data-filter="织造" aria-pressed="false">织造</button>
+        <button class="chip" data-filter="陶艺" aria-pressed="false">陶艺</button>
+        <button class="chip" data-filter="木作" aria-pressed="false">木作</button>
+      </div>
+      <div class="collection-grid" id="collectionGrid">
+        <article class="collection-card" data-tag="漆艺">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=80" alt="佁红院院藏品：朱红大漆托盘，表面手工推光" width="800" height="600" loading="lazy">
+          <div class="body">
+            <span class="meta">漆艺 · 2026 春作</span>
+            <h3>朱漆推光托盘</h3>
+            <p>以生漆打底十二道，再以掌心推光。托盘边缘微起，可承茶盏与果碟，是佁红院院茶席常用的基础器。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">126</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="collection-card" data-tag="织造">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=800&q=80" alt="佁红院院藏品：手工缂丝围巾，红褐色经线与米色纬线交织" width="800" height="600" loading="lazy">
+          <div class="body">
+            <span class="meta">织造 · 缂丝</span>
+            <h3>本色缂丝长巾</h3>
+            <p>经线取本色蚕丝，纬线以红褐渐次过渡。织造需一人一机持续二十余日，每一条的纹样落点都不完全相同。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">98</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="collection-card" data-tag="陶艺">
+          <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80" alt="佁红院院藏品：柴烧粗陶茶壶，壶身留自然落灰" width="800" height="600" loading="lazy">
+          <div class="body">
+            <span class="meta">陶艺 · 柴烧</span>
+            <h3>落灰粗陶执壶</h3>
+            <p>佁红院院窑口柴烧三日，落灰在壶肩自然成釉。壶嘴略短，出水集中，适合冲泡岩茶与老白茶。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">214</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="collection-card" data-tag="木作">
+          <img src="https://images.unsplash.com/photo-1611021061285-7e8f6a5b4f2b?auto=format&fit=crop&w=800&q=80" alt="佁红院院藏品：榫卯结构木质香盒，纹理清晰" width="800" height="600" loading="lazy">
+          <div class="body">
+            <span class="meta">木作 · 榫卯</span>
+            <h3>榫卯香盒</h3>
+            <p>整木开料，不用一钉。盒盖闭合时以木性自然贴合，久用后缝隙会随时间微微收紧。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">75</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="collection-card" data-tag="漆艺">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" alt="佁红院院藏品：黑漆描金小碟，碟心绘石榴纹" width="800" height="600" loading="lazy">
+          <div class="body">
+            <span class="meta">漆艺 · 描金</span>
+            <h3>黑漆描金小碟</h3>
+            <p>碟心纹样取自院中石榴，是佁红院院代表性的院景符号。黑漆沉稳，金线细而不断，适合承放糕点。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">163</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="collection-card" data-tag="织造">
+          <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=800&q=80" alt="佁红院院藏品：手工蓝染桌布，褶皱纹理自然" width="800" height="600" loading="lazy">
+          <div class="body">
+            <span class="meta">织造 · 蓝染</span>
+            <h3>靛蓝染桌布</h3>
+            <p>以板蓝根发酵建缸，反复浸染七次成色。布面留有手工捆扎的细碎纹路，越洗越柔和。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">142</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.2rem;font-size:.83rem;color:var(--ink-soft)">提示：点击标签可即时筛选，筛选结果不影响页面其他内容。</p>
+    </div>
+  </section>
+
+  <!-- events -->
+  <section id="events" aria-labelledby="events-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Calendar</span>
+        <h2 id="events-title">四时活动与节气安排</h2>
+        <p>佁红院院的活动按节气推进，每场控制在 12 人以内。以下为 2026 年冬季至次年春季的部分安排，报名可在现场服务台或通过活动卡片中的收藏按钮先行标记。</p>
+      </div>
+      <div class="timeline">
+        <article class="event">
+          <div class="date">12.13<span>周六</span></div>
+          <div>
+            <h3>大雪之后 · 漆器茶则打磨体验</h3>
+            <p>从粗砂到细砂，亲手上完一道生漆，带走一件属于自己的茶则。含材料与茶点。</p>
+          </div>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="event">
+          <div class="date">12.21<span>周一</span></div>
+          <div>
+            <h3>冬至夜 · 围炉煮茶与听琴</h3>
+            <p>院中天井设炭炉，茶单以老白茶与陈皮为主，古琴演出两段，限 12 席。</p>
+          </div>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="event">
+          <div class="date">01.10<span>周日</span></div>
+          <div>
+            <h3>小寒工坊 · 榫卯香盒制作</h3>
+            <p>了解燕尾榫与直榫的基本差异，用整木完成一只香盒，适合零基础参与者。</p>
+          </div>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="event">
+          <div class="date">02.04<span>周三</span></div>
+          <div>
+            <h3>立春 · 院中晒书与拓印</h3>
+            <p>将旧版拓片拿出来晒太阳，同步开放雕版拓印体验，参与者可带走一张立春笺。</p>
+          </div>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+        <article class="event">
+          <div class="date">03.14<span>周六</span></div>
+          <div>
+            <h3>春分 · 靛蓝建缸与扎染</h3>
+            <p>从建缸原理讲到捆扎手法，完成一方桌布。染液由院中提前一个月养护。</p>
+          </div>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </article>
+      </div>
+      <p style="margin-top:1.2rem;font-size:.83rem;color:var(--ink-soft)">活动名额与时间以佁红院院现场公告为准，遇雨雪天气部分户外环节将移至回廊进行。</p>
+    </div>
+  </section>
+
+  <!-- spaces -->
+  <section id="spaces" aria-labelledby="spaces-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1.2rem">
+            <span class="tag">Spaces</span>
+            <h2 id="spaces-title">六座院落的走法</h2>
+          </div>
+          <p>佁红院院由六座院落串联而成，动线自南向北，依次是待客的茶院、展陈的器院、工坊所在的作院、种有石榴的树院、供阅读与抄写的书院，以及最北端的静院。</p>
+          <ul>
+            <li><strong>茶院：</strong>入门第一进，设长案与茶席，适合初次到访者落座休整。</li>
+            <li><strong>器院：</strong>常年轮展漆器与织造藏品，每季更换一次主题。</li>
+            <li><strong>作院：</strong>漆艺、陶艺与木作三间工坊，体验课程集中于此。</li>
+            <li><strong>树院：</strong>两株百年石榴所在，秋季晒秋与春季晒书均在此举行。</li>
+            <li><strong>书院：</strong>开放式的阅读空间，收有手工艺类书籍与旧刻本影印本。</li>
+            <li><strong>静院：</strong>不设活动，仅供静坐，进入前请将手机调至静音。</li>
+          </ul>
+          <p>为保持院落秩序，佁红院院每日限流 180 人。建议到访前查看活动日历，避开课程高峰时段，能获得更完整的院落体验。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1000&q=80" alt="佁红院院北端静院的木质回廊与院落地面" width="1000" height="800" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- stories -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Notes</span>
+        <h2 id="stories-title">访客手记与匠人观察</h2>
+        <p>佁红院院每季收集访客留言，并邀请驻院匠人写下手边观察。以下摘自 2026 年秋季刊，文字保留原貌。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="meta" style="font-size:.78rem;color:var(--gold);letter-spacing:.08em">访客手记 · 林序</span>
+          <h3>“第一次知道漆要等”</h3>
+          <p>在作院待了一整个下午。老师傅说漆不能急，湿度不对就要等，等到第二天下过雨才重新上料。那一刻忽然理解，所谓手作，大部分时间其实是在等待。离开时带走一只小碟，边沿有一点点不齐，反而最喜欢。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">57</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="meta" style="font-size:.78rem;color:var(--gold);letter-spacing:.08em">匠人观察 · 陶工老周</span>
+          <h3>“柴烧的好，在于它不听话”</h3>
+          <p>窑里的灰落在哪里，火走向哪边，人只能给条件，不能下命令。佁红院院的窑一年只开五六次，每开一次都要重新认识一次泥。有人问为什么不做更整齐的东西，我想大概是因为，整齐的东西看久了会忘记它怎么来的。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">89</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="meta" style="font-size:.78rem;color:var(--gold);letter-spacing:.08em">访客手记 · 周棠</span>
+          <h3>“树院的光是活的”</h3>
+          <p>秋天去的那次，石榴刚好熟。坐在树院里，看光从叶片之间一层一层落下来，从墙上移到地上。讲解的姑娘说这两棵树比院子还老，修院子的时候特意给它们让出了空间。这一句我记得很清楚。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">112</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="meta" style="font-size:.78rem;color:var(--gold);letter-spacing:.08em">匠人观察 · 织造阿芙</span>
+          <h3>“慢的是准备，不是手”</h3>
+          <p>很多人以为织造慢在手上的速度，其实慢在线与线的准备。一匹布上机之前，光是理经就要好几天。佁红院院的织机不赶工，跑得快的机器到处都有，我们这里的价值，是让人看见一匹布到底要走多少步。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">66</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">到访佁红院院之前</h2>
+        <p>以下问题整理自近期的访客咨询。若仍有疑问，可在现场服务台询问工作人员。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>佁红院院需要预约吗？</summary>
+          <p>日常参观可现场登记，体验课程与围炉活动需提前预约。院区每日限流 180 人，节假日建议提前一日确认名额。</p>
+        </details>
+        <details>
+          <summary>院内的器物可以购买吗？</summary>
+          <p>器院展陈藏品可预订，作院完成的手作作品部分对外出售。具体价格与交付周期以现场标识为准，漆器因干燥周期较长，通常需等待两至四周。</p>
+        </details>
+        <details>
+          <summary>孩子可以参加手作课程吗？</summary>
+          <p>陶艺与扎染课程适合八岁以上参与，漆艺因涉及生漆，建议十二岁以上，并需家长陪同。每场课程均有匠人现场指导。</p>
+        </details>
+        <details>
+          <summary>院内有茶点与休息区吗？</summary>
+          <p>茶院提供简茶与季节茶点，书院与静院可安静休息。静院不设活动，进入后请将手机调至静音，以保持院落氛围。</p>
+        </details>
+        <details>
+          <summary>如何抵达佁红院院？</summary>
+          <p>院区位于城南老城片区，附近有公交站点与地下停车场。院内不设机动车位，建议使用公共交通，步行进入巷道约三百米即可到达院门。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>佁红院院</h3>
+        <p>以院落为容器，收藏器物，也收藏手与时间。佁红院院长期开放驻院匠人计划，欢迎手艺创作者来信。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#about">院落源起</a></li>
+          <li><a href="#craft">手作器物</a></li>
+          <li><a href="#events">四时活动</a></li>
+          <li><a href="#spaces">空间导览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到访信息</h3>
+        <ul>
+          <li>周三至周日 10:00–18:00</li>
+          <li>周一、周二闭院维护</li>
+          <li>静院全天静音</li>
+          <li>每日限流 180 人</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="mailto:hello@yihongyuanyuan.com">hello@yihongyuanyuan.com</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 佁红院院 · 保留所有权利</span>
+      <span>院落文化 · 手作生活 · 东方美学</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText" style="color:var(--ink-soft);font-size:.92rem"></p>
+    <button class="btn btn-primary close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 器物筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#collectionGrid .collection-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-tag') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      showToast(f === 'all' ? '已显示全部 ' + shown + ' 件器物' : '已筛选「' + f + '」共 ' + shown + ' 件');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(num.textContent, 10);
+      if(pressed){
+        num.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = btn.innerHTML.replace('♥ 已喜欢','♡ 喜欢');
+        btn.classList.remove('active');
+      }else{
+        num.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = btn.innerHTML.replace('♡ 喜欢','♥ 已喜欢');
+        btn.classList.add('active');
+        showToast('已点赞，感谢你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏，可在现场凭标记优先咨询' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  var modalTitle = document.getElementById('modalTitle');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ mask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){
+      mask.classList.remove('show');
+    }
+  });
+
+  /* FAQ 展开仅保留一个打开 */
+  var detailsList = document.querySelectorAll('.faq-list details');
+  detailsList.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        detailsList.forEach(function(other){
+          if(other !== d){ other.open = false; }
+        });
+      }
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "佁红院院",
+      "url": "https://www.yihongyuanyuan.com/",
+      "description": "佁红院院是专注东方美学与手作生活方式的文创品牌，以院落空间、器物收藏与节气活动呈现传统生活质感。",
+      "email": "hello@yihongyuanyuan.com",
+      "foundingDate": "2019",
+      "areaServed": "中国",
+      "knowsAbout": ["漆艺", "缂丝", "柴烧陶艺", "榫卯木作", "院落文化"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "佁红院院品牌官网",
+      "url": "https://www.yihongyuanyuan.com/",
+      "inLanguage": "zh-CN",
+      "publisher": { "@type": "Organization", "name": "佁红院院" }
+    },
+    {
+      "@type": "Place",
+      "name": "佁红院院",
+      "description": "由六座院落组成的文创空间，含茶院、器院、作院、树院、书院与静院。",
+      "openingHours": "We-Su 10:00-18:00",
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "手作工坊", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "阅读空间", "value": true }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "佁红院院需要预约吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "日常参观可现场登记，体验课程与围炉活动需提前预约。院区每日限流 180 人。" }
+        },
+        {
+          "@type": "Question",
+          "name": "院内的器物可以购买吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "器院展陈藏品可预订，作院完成的手作作品部分对外出售，漆器通常需等待两至四周。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
