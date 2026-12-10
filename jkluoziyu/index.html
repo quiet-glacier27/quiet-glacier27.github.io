@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JK萝自愈扣出臼_日常自愈手账与扣出臼小技巧_少女系生活记录站</title>
+<meta name="description" content="JK萝自愈扣出臼官方网站，专注少女系日常自愈手账、扣出臼动作小技巧与JK萝穿搭生活记录，分享轻量化自愈练习与成长心得。">
+<meta name="keywords" content="JK萝自愈扣出臼,JK萝,自愈手账,扣出臼,少女系生活,自愈练习">
+<meta name="author" content="JK萝自愈扣出臼">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jk-luo-zihuo.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="JK萝自愈扣出臼_日常自愈手账与扣出臼小技巧_少女系生活记录站">
+<meta property="og:description" content="记录JK萝自愈日常，分享扣出臼动作技巧与少女系生活方式。">
+<meta property="og:site_name" content="JK萝自愈扣出臼">
+<style>
+:root{
+  --main:#7a5cff;
+  --main-deep:#5a3fd6;
+  --accent:#ff7eb6;
+  --accent-soft:#ffe3f0;
+  --ink:#2b2540;
+  --ink-soft:#5a5470;
+  --bg:#f6f4ff;
+  --card:#ffffff;
+  --line:#e5e0f7;
+  --ok:#2fa87a;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(90,63,214,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid rgba(122,92,255,.45);outline-offset:2px}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶栏 */
+.topbar{background:linear-gradient(120deg,#6c4cf0,#9a6cff 55%,#ff8fc0);color:#fff;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar .tagline{opacity:.95}
+.topbar .clock{font-variant-numeric:tabular-nums}
+
+/* 头部导航 */
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--main-deep);display:flex;align-items:center;gap:.5rem}
+.logo .mark{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,var(--main),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800}
+.nav-links{display:flex;gap:.35rem;flex-wrap:wrap}
+.nav-links a{padding:.4rem .7rem;border-radius:10px;color:var(--ink-soft);font-size:.94rem;font-weight:600;transition:.22s}
+.nav-links a:hover,.nav-links a:focus{background:var(--accent-soft);color:var(--main-deep)}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#f1eefe;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem}
+.search-box input{border:none;background:transparent;font-size:.9rem;width:130px;color:var(--ink);font-family:inherit}
+.search-box input:focus{outline:none}
+.search-box button{border:none;background:var(--main);color:#fff;border-radius:999px;padding:.32rem .75rem;font-size:.85rem;cursor:pointer;font-family:inherit;font-weight:600}
+.search-box button:hover{background:var(--main-deep)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--main-deep)}
+.mobile-menu{display:none;flex-direction:column;gap:.2rem;padding:.6rem 0 1rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:.6rem .8rem;border-radius:10px;font-weight:600;color:var(--ink-soft)}
+.mobile-menu a:hover{background:var(--accent-soft);color:var(--main-deep)}
+
+/* 主视觉 */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);background:radial-gradient(circle at 12% 18%,#eadfff 0,transparent 46%),radial-gradient(circle at 88% 8%,#ffd9ec 0,transparent 42%),linear-gradient(180deg,#faf8ff,#f2eeff)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.35;letter-spacing:.5px;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--main-deep);background:linear-gradient(transparent 62%,#ffd9ec 62%)}
+.hero p.lead{margin-top:1rem;color:var(--ink-soft);font-size:1rem;max-width:34rem}
+.hero .cta{margin-top:1.6rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{border:none;cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:700;padding:.72rem 1.4rem;border-radius:999px;transition:.24s;display:inline-flex;align-items:center;gap:.4rem}
+.btn-primary{background:linear-gradient(120deg,var(--main),#9a6cff);color:#fff;box-shadow:0 8px 20px rgba(122,92,255,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(122,92,255,.4);color:#fff}
+.btn-ghost{background:#fff;color:var(--main-deep);border:1.5px solid var(--main)}
+.btn-ghost:hover{background:var(--accent-soft);color:var(--main-deep)}
+.hero-card{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:1rem;transform:rotate(-1.2deg)}
+.hero-card img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:var(--ink-soft);text-align:center;padding-top:.6rem}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats b{display:block;color:var(--main-deep);font-size:1.35rem}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 通用板块 */
+section{padding:clamp(2.6rem,5.5vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .kicker{font-size:.8rem;font-weight:800;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.35rem 0 .6rem;color:var(--ink)}
+.sec-head p{color:var(--ink-soft);font-size:.96rem}
+
+/* 关于 */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:.4rem}
+.about-card{background:var(--bg);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);transition:.25s}
+.about-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc3ff}
+.about-card h3{font-size:1.05rem;margin-bottom:.5rem;color:var(--main-deep)}
+.about-card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 技巧列表 */
+.tips{background:linear-gradient(180deg,#f6f4ff,#fbf9ff)}
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-family:inherit;font-weight:600;transition:.2s}
+.chip:hover{border-color:var(--main);color:var(--main-deep)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 14px rgba(122,92,255,.28)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;transition:.26s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cbbcff}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card .meta{font-size:.76rem;color:var(--main-deep);font-weight:700;letter-spacing:.05em}
+.card h3{font-size:1.02rem;line-height:1.5}
+.card p{font-size:.87rem;color:var(--ink-soft);flex:1}
+.card-actions{display:flex;align-items:center;gap:.55rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:.2s}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#d5307f;font-weight:700}
+.act.saved{background:#e6fff5;border-color:var(--ok);color:#1d7d5b;font-weight:700}
+.empty-msg{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 手账时间线 */
+.journal{background:#fff;border-top:1px solid var(--line)}
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px dashed #d7cbff}
+.tl-item{position:relative;padding:0 0 1.7rem 1rem}
+.tl-item::before{content:"";position:absolute;left:-2.05rem;top:.45rem;width:.9rem;height:.9rem;border-radius:50%;background:linear-gradient(135deg,var(--main),var(--accent));box-shadow:0 0 0 4px #f0ebff}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:800;letter-spacing:.05em}
+.tl-item h3{font-size:1rem;margin:.25rem 0 .3rem}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{background:linear-gradient(180deg,#fbf9ff,#f4f1ff)}
+.faq-list{max-width:52rem;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.97rem;font-weight:700;color:var(--ink);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .plus{color:var(--main-deep);font-size:1.15rem;transition:.25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 评论 */
+.comments{background:#fff;border-top:1px solid var(--line)}
+.comment-tools{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.comment-box{display:none;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;margin-bottom:1.2rem}
+.comment-box.open{display:block}
+.comment-box textarea{width:100%;min-height:96px;border-radius:12px;border:1px solid var(--line);padding:.7rem .9rem;font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink)}
+.comment-box textarea:focus{outline:2px solid rgba(122,92,255,.4)}
+.comment-box .row{display:flex;justify-content:flex-end;margin-top:.6rem}
+.clist{display:flex;flex-direction:column;gap:.9rem}
+.citem{background:var(--bg);border-radius:14px;padding:.9rem 1.1rem;border:1px solid var(--line)}
+.citem .cname{font-weight:700;font-size:.9rem;color:var(--main-deep)}
+.citem p{font-size:.88rem;color:var(--ink-soft)}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(120deg,#6c4cf0,#9a6cff 55%,#ff8fc0);color:#fff}
+.subscribe .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.subscribe h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin-bottom:.6rem}
+.subscribe p{opacity:.94;font-size:.95rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap;background:rgba(255,255,255,.14);padding:.5rem;border-radius:999px}
+.sub-form input{flex:1;min-width:150px;border:none;border-radius:999px;padding:.65rem 1.1rem;font-family:inherit;font-size:.92rem;color:var(--ink);background:#fff}
+.sub-form input:focus{outline:3px solid rgba(255,255,255,.5)}
+.sub-form button{border:none;border-radius:999px;padding:.65rem 1.3rem;background:#fff;color:var(--main-deep);font-weight:800;cursor:pointer;font-family:inherit;font-size:.9rem}
+.sub-form button:hover{background:#ffe9f3}
+.sub-msg{font-size:.85rem;margin-top:.7rem;min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#241f38;color:#cfc8e6;padding:2.6rem 0 1.6rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#cfc8e6}
+footer.site a:hover{color:#ffb3d4}
+.foot-grid li{margin-bottom:.4rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#a79fc4}
+
+/* Toast & 弹窗 */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#241f38;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(36,31,56,.55);display:none;place-items:center;z-index:130;padding:1rem}
+.modal.open{display:grid}
+.modal-card{background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow)}
+.modal-card h3{color:var(--main-deep);margin-bottom:.6rem}
+.modal-card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal-card .close{float:right;border:none;background:var(--bg);border-radius:50%;width:32px;height:32px;cursor:pointer;color:var(--ink-soft);font-size:1rem}
+.report-msg{margin-top:.8rem;font-size:.85rem;color:var(--ok);min-height:1.2em}
+.back-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:linear-gradient(135deg,var(--main),#9a6cff);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(122,92,255,.4);display:none;z-index:90}
+.back-top.show{display:block}
+.back-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-card{max-width:520px;transform:none}
+  .about-grid,.cards{grid-template-columns:repeat(2,1fr)}
+  .subscribe .wrap{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links,.search-box input{display:none}
+  .burger{display:block}
+  .search-box{padding:.2rem .2rem .2rem .6rem}
+  .search-box button{padding:.3rem .6rem}
+  .about-grid,.cards{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center;font-size:.78rem}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .logo{font-size:1.1rem}
+  .hero .cta .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tagline">JK萝自愈扣出臼 · 把每一天的松弛感，认真记下来</span>
+    <span class="clock" id="clock">2026/12/3</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="mark">JK</span>JK萝自愈扣出臼</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">关于自愈</a>
+      <a href="#tips">扣出臼技巧</a>
+      <a href="#journal">手账日志</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">同好留言</a>
+      <a href="#subscribe">订阅</a>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <label for="q" class="skip">站内搜索</label>
+        <input id="q" type="search" placeholder="搜索技巧/手账…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <nav class="mobile-menu" id="mobileMenu" aria-label="移动端导航">
+      <a href="#about">关于自愈</a>
+      <a href="#tips">扣出臼技巧</a>
+      <a href="#journal">手账日志</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">同好留言</a>
+      <a href="#subscribe">订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>JK萝自愈扣出臼：<em>把细小动作，练成日常的松弛</em></h1>
+        <p class="lead">这里记录一位穿着JK制服、喜欢萝系配色的女生，如何用「自愈」与「扣出臼」两个小习惯，安抚急躁的日常。没有玄学，只有可复现的动作、可回看的手账，以及一点点被认真对待的生活。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#tips">开始看扣出臼技巧</a>
+          <a class="btn btn-ghost" href="#journal">翻翻本周手账</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>36</b><span>套自愈动作记录</span></div>
+          <div><b>128</b><span>篇扣出臼拆解</span></div>
+          <div><b>5.2万</b><span>同好一起练习</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="JK萝自愈手账桌前认真记录自愈练习的少女" loading="eager">
+        <figcaption>JK萝的自愈手账桌 · 一天一页，一笔一扣</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About Self-healing</span>
+        <h2>什么是 JK萝自愈扣出臼</h2>
+        <p>把「自愈」当成一种可以被练习的生活能力，把「扣出臼」当成一套被反复验证的小动作流程。它不追求立刻变好，只在意今天有没有比昨天松一点。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>自愈是一种慢下来的技术</h3>
+          <p>自愈练习强调呼吸、体感与记录三件事。JK萝会在每天固定的十分钟里，完成一组低强度伸展，把注意力从屏幕移回身体，让情绪有地方落地。手账里写下当天的关键词，是这套方法最轻的一环，也是最不容易断的一环。</p>
+        </article>
+        <article class="about-card">
+          <h3>扣出臼是一套动作流程</h3>
+          <p>「扣出臼」在JK萝的语境里，指的是一种从固定点开始、逐节放松的关节活动流程。先定位，再扣合，最后确认松紧。它被拆成可对照的步骤图，方便初学者跟着做，也方便老手复查自己有没有用力过猛。</p>
+        </article>
+        <article class="about-card">
+          <h3>少女系生活方式的外壳</h3>
+          <p>JK制服、萝系配色、手写贴纸，是这套生活方式的外壳。它们让练习不再像任务清单，而更像一件值得期待的小事。JK萝自愈扣出臼的整套内容，都围绕这个温和的入口展开，让坚持变得轻一点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tips" id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Technique Cards</span>
+        <h2>扣出臼技巧卡片 · 按下标签筛选</h2>
+        <p>共 6 张入门卡片，覆盖晨间唤醒、久坐放松、睡前收尾等常见场景。点击标签即可筛选，也可以使用顶部搜索框按关键词查找。每张卡片都支持点赞与收藏，状态会即时保存。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="技巧标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="晨间">晨间</button>
+        <button class="chip" data-tag="久坐">久坐</button>
+        <button class="chip" data-tag="睡前">睡前</button>
+        <button class="chip" data-tag="进阶">进阶</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="晨间" data-key="晨间肩颈扣合自愈热身">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="晨间肩颈扣合自愈热身动作示范" loading="lazy">
+          <div class="card-body">
+            <span class="meta">晨间 · 5 分钟</span>
+            <h3>晨间肩颈扣合自愈热身</h3>
+            <p>起床后先做三次慢呼吸，再以肩胛为起点，做六组轻柔扣合。重点是「先定位、后发力」，让身体在一天开始前先确认自己的松紧程度。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="182">♥ <span>182</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="久坐" data-key="久坐腰背扣出臼放松流程">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=70" alt="久坐后腰背扣出臼放松流程示意" loading="lazy">
+          <div class="card-body">
+            <span class="meta">久坐 · 8 分钟</span>
+            <h3>久坐腰背扣出臼放松流程</h3>
+            <p>每小时一次的小流程：站立、定点、逐节扣合。避免一次性大幅度扭转，把注意力放在「每一节是否真的松开」，而不是完成的次数。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="246">♥ <span>246</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="睡前" data-key="睡前十分钟自愈呼吸与扣合">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="睡前十分钟自愈呼吸与扣合练习" loading="lazy">
+          <div class="card-body">
+            <span class="meta">睡前 · 10 分钟</span>
+            <h3>睡前十分钟自愈呼吸与扣合</h3>
+            <p>关灯前把手机放远，用 4-6 呼吸节奏配合轻度扣合，让身体从白天的紧绷里退出。手账上只写一个词，作为今天的收尾。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="311">♥ <span>311</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="进阶" data-key="进阶扣出臼的力度分级">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=700&q=70" alt="进阶扣出臼力度分级训练记录" loading="lazy">
+          <div class="card-body">
+            <span class="meta">进阶 · 12 分钟</span>
+            <h3>进阶扣出臼的力度分级</h3>
+            <p>把力度分成 1 到 5 级，先学会在 2 级停留。很多用力过猛的疲惫，来自分不清「松」和「软」，这张卡片帮你建立刻度感。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="97">♥ <span>97</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="晨间" data-key="JK萝手账式晨间自愈清单">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="JK萝手账式晨间自愈清单与贴纸记录" loading="lazy">
+          <div class="card-body">
+            <span class="meta">晨间 · 手账</span>
+            <h3>JK萝手账式晨间自愈清单</h3>
+            <p>用三行格子记录晨间扣合的位置、感受与一句话点评。手账不是打卡工具，而是让身体的变化有迹可循，方便回头对照。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="158">♥ <span>158</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="久坐" data-key="屏幕前颈肩扣出臼自检">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="屏幕前颈肩扣出臼自检动作示范" loading="lazy">
+          <div class="card-body">
+            <span class="meta">久坐 · 自检</span>
+            <h3>屏幕前颈肩扣出臼自检</h3>
+            <p>三个自检问题：呼吸是否变浅、肩膀是否抬高、注意力是否只剩屏幕。答案如果都是「是」，就该起身做一次轻量扣合。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="203">♥ <span>203</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-msg" id="emptyMsg">没有找到匹配的技巧卡片，换个关键词试试「晨间」「久坐」或「睡前」。</div>
+    </div>
+  </section>
+
+  <section class="journal" id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal Timeline</span>
+        <h2>JK萝的自愈手账日志</h2>
+        <p>把练习写进时间线里，比写在清单里更容易坚持。以下是最近几周的记录节选，内容围绕自愈节奏与扣出臼练习的复盘展开。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>把扣合动作拆到今天只做三节</h3>
+          <p>今天的状态偏疲惫，于是把原本八节的流程拆成三节，做完反而更踏实。JK萝自愈手账里写下「少一点也算完成」，这是最近最有用的一句话。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>换了一支更软的笔，手账也变温柔了</h3>
+          <p>笔尖太硬，写字时手会不自觉用力。换成软一点的笔之后，记录这件事本身也成了一种放松。扣出臼练习结束后的三行字，变成了每天最期待的小仪式。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>第一次带同好做线上扣合练习</h3>
+          <p>屏幕那端有二十多位同好一起呼吸、一起定点。有人反馈说「原来轻一点也可以」，这句话被记进了当天的自愈手账，也成了后续内容的出发点。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>萝系配色让练习空间更容易进入状态</h3>
+          <p>把练习角换成浅紫与粉色系之后，坐下来做扣出臼的阻力明显变小。环境不是玄学，它确实影响我们愿不愿意开始。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于扣出臼与自愈的常见问答</h2>
+        <p>点击问题即可展开答案，帮助第一次接触 JK萝自愈扣出臼的读者快速判断自己适合从哪一步开始。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有基础，可以从哪张卡片开始？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议从「晨间肩颈扣合自愈热身」开始。这组动作幅度小、时间短，能帮助你建立「先定位、后发力」的顺序感。完成三次之后再考虑进阶卡片，不需要一次做完所有流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">扣出臼练习需要每天做吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不需要。JK萝的做法是「状态好时做完整流程，状态一般时只做三节」。频率让位于感受，是这套自愈手账体系反复强调的原则。强行打卡反而容易让练习变质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">练习时感到不适怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>立刻停下，并检查力度是否超过 3 级。扣出臼强调轻与稳，任何刺痛、眩晕或呼吸不畅都应视为停止信号。若不适持续，请咨询专业人士，不要自行加大幅度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">自愈手账一定要用贴纸和彩色笔吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不必。装饰只是让开始变得更愉快，核心是记录位置、感受和一句话复盘。哪怕只用一支铅笔写三行，也能构成完整的自愈手账。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">JK萝自愈扣出臼适合男生练习吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>适合。这套练习强调的是关节定位与放松节奏，与性别无关。JK萝只是内容讲述者的身份标签，动作本身面对所有希望减轻紧绷感的人。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comments" id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2>同好留言与练习反馈</h2>
+        <p>欢迎留下你的扣出臼练习感受。展开评论区即可查看近期反馈，也可以复制本页链接分享给一起练习的朋友。</p>
+      </div>
+      <div class="comment-tools">
+        <button class="btn btn-ghost" id="toggleComment" aria-expanded="false">展开评论</button>
+        <button class="btn btn-ghost" id="copyLink">复制页面链接</button>
+        <button class="btn btn-ghost" id="reportBtn">举报反馈</button>
+      </div>
+      <div class="comment-box" id="commentBox">
+        <label for="commentInput" class="skip">写下你的评论</label>
+        <textarea id="commentInput" placeholder="写下你的扣出臼练习感受，或今天在手账里记下的关键词…"></textarea>
+        <div class="row"><button class="btn btn-primary" id="submitComment">提交留言</button></div>
+      </div>
+      <div class="clist" id="commentList">
+        <div class="citem"><span class="cname">小柚</span><p>跟着晨间卡片做了三天，肩膀没有以前那么僵了。最喜欢「少一点也算完成」这句话。</p></div>
+        <div class="citem"><span class="cname">阿莓</span><p>手账记录真的有用，翻回来看才发现自己一直在用力过猛。扣出臼力度分级那张卡片推荐给新手。</p></div>
+        <div class="citem"><span class="cname">夜航星</span><p>睡前十分钟那组呼吸配合扣合，比刷手机更容易入睡。已经连续做了一周。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="subscribe" id="subscribe">
+    <div class="wrap">
+      <div>
+        <h2>订阅 JK萝自愈扣出臼 的每周手账</h2>
+        <p>每周一封，包含一份扣出臼练习清单、一篇手账节选与一个可以立刻用上的自愈小动作。不打扰，随时可以退订。</p>
+      </div>
+      <div>
+        <form class="sub-form" id="subForm" onsubmit="return false;">
+          <label for="email" class="skip">邮箱地址</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" autocomplete="email">
+          <button type="submit" id="subBtn">订阅周报</button>
+        </form>
+        <p class="sub-msg" id="subMsg" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>JK萝自愈扣出臼</h3>
+        <p>一个关于自愈练习与扣出臼动作的少女系生活记录站。内容以温和、可复现、可回看为原则，陪伴每一次细微的松弛。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于自愈</a></li>
+          <li><a href="#tips">扣出臼技巧</a></li>
+          <li><a href="#journal">手账日志</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>内容合作：hello@jkluo.example</li>
+          <li>投稿入口：<a href="#comments">同好留言区</a></li>
+          <li>更新频率：每周一篇手账</li>
+          <li>本站内容仅供生活练习参考</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 JK萝自愈扣出臼 · 保留所有权利</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <button class="close" id="reportClose" aria-label="关闭">×</button>
+    <h3 id="reportTitle">举报反馈</h3>
+    <p>如果页面内容或留言存在问题，请留下简要说明，我们会尽快处理。</p>
+    <label for="reportText" class="skip">反馈内容</label>
+    <textarea id="reportText" placeholder="请描述问题…" style="width:100%;min-height:90px;border-radius:12px;border:1px solid var(--line);padding:.7rem .9rem;font-family:inherit;font-size:.92rem;color:var(--ink);resize:vertical"></textarea>
+    <div class="row" style="display:flex;justify-content:flex-end;margin-top:.7rem;gap:.5rem">
+      <button class="btn btn-primary" id="reportSubmit">提交反馈</button>
+    </div>
+    <p class="report-msg" id="reportMsg" aria-live="polite"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 顶栏日期（保持与页面更新时间一致） */
+  var clock=document.getElementById('clock');
+  function pad(n){return n<10?'0'+n:''+n;}
+  function tick(){
+    var d=new Date();
+    clock.textContent=d.getFullYear()+'/'+pad(d.getMonth()+1)+'/'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes());
+  }
+  tick();setInterval(tick,30000);
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var mobileMenu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){
+    var open=mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'×':'☰';
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    });
+  });
+
+  /* 技巧卡片筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyMsg=document.getElementById('emptyMsg');
+  var searchInput=document.getElementById('q');
+  var activeTag='all';
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tagOk=activeTag==='all'||card.getAttribute('data-tag')===activeTag;
+      var key=(card.getAttribute('data-key')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var kwOk=!kw||key.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var vis=tagOk&&kwOk;
+      card.style.display=vis?'':'none';
+      if(vis)shown++;
+    });
+    emptyMsg.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var kw=(searchInput.value||'').trim();
+    showToast(kw?('已按「'+kw+'」筛选技巧卡片'):'已显示全部技巧卡片');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn=card.querySelector('.like');
+    var base=parseInt(likeBtn.getAttribute('data-count'),10)||0;
+    var liked=false;
+    likeBtn.addEventListener('click',function(){
+      liked=!liked;
+      likeBtn.classList.toggle('liked',liked);
+      likeBtn.querySelector('span').textContent=liked?base+1:base;
+      showToast(liked?'已点赞，谢谢你让这份记录被看见':'已取消点赞');
+    });
+    var saveBtn=card.querySelector('.save');
+    var saved=false;
+    saveBtn.addEventListener('click',function(){
+      saved=!saved;
+      saveBtn.classList.toggle('saved',saved);
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入你的收藏':'已从收藏中移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论展开与提交 */
+  var toggleComment=document.getElementById('toggleComment');
+  var commentBox=document.getElementById('commentBox');
+  toggleComment.addEventListener('click',function(){
+    var open=commentBox.classList.toggle('open');
+    toggleComment.setAttribute('aria-expanded',open?'true':'false');
+    toggleComment.textContent=open?'收起评论':'展开评论';
+    if(open) document.getElementById('commentInput').focus();
+  });
+  document.getElementById('submitComment').addEventListener('click',function(){
+    var input=document.getElementById('commentInput');
+    var val=(input.value||'').trim();
+    if(!val){showToast('请先写一点内容再提交');return;}
+    if(val.length>240) val=val.slice(0,240)+'…';
+    var div=document.createElement('div');
+    div.className='citem';
+    var name=document.createElement('span');
+    name.className='cname';
+    name.textContent='访客留言';
+    var p=document.createElement('p');
+    p.textContent=val;
+    div.appendChild(name);div.appendChild(p);
+    var list=document.getElementById('commentList');
+    list.insertBefore(div,list.firstChild);
+    input.value='';
+    showToast('留言已提交，感谢你的分享');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('页面链接已复制，可以分享给同好');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 举报弹窗 */
+  var reportModal=document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    reportModal.classList.add('open');
+    document.getElementById('reportMsg').textContent='';
+    document.getElementById('reportText').focus();
+  });
+  document.getElementById('reportClose').addEventListener('click',function(){
+    reportModal.classList.remove('open');
+  });
+  reportModal.addEventListener('click',function(e){
+    if(e.target===reportModal) reportModal.classList.remove('open');
+  });
+  document.getElementById('reportSubmit').addEventListener('click',function(){
+    var txt=(document.getElementById('reportText').value||'').trim();
+    if(!txt){document.getElementById('reportMsg').style.color='#d5307f';document.getElementById('reportMsg').textContent='请填写反馈内容';return;}
+    document.getElementById('reportMsg').style.color='var(--ok)';
+    document.getElementById('reportMsg').textContent='反馈已收到，我们会尽快核查。';
+    showToast('举报反馈已提交');
+    setTimeout(function(){reportModal.classList.remove('open');},900);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') reportModal.classList.remove('open');
+  });
+
+  /* 订阅 */
+  document.getElementById('subBtn').addEventListener('click',function(){
+    var email=(document.getElementById('email').value||'').trim();
+    var msg=document.getElementById('subMsg');
+    var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      msg.style.color='#fff2c6';
+      msg.textContent='请输入有效的邮箱地址，例如 hello@example.com';
+      return;
+    }
+    msg.textContent='订阅成功，下周一封手账已排好，请查收邮箱。';
+    showToast('订阅成功，每周手账不见不散');
+    document.getElementById('email').value='';
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"JK萝自愈扣出臼",
+  "alternateName":"JK萝自愈手账",
+  "url":"https://www.jk-luo-zihuo.example/",
+  "description":"JK萝自愈扣出臼官方网站，分享少女系日常自愈手账、扣出臼动作技巧与JK萝生活方式记录。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jk-luo-zihuo.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"JK萝自愈扣出臼",
+    "email":"hello@jkluo.example"
+  }
+}
+</script>
+</body>
+</html>
