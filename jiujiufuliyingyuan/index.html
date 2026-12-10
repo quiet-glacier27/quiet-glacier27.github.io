@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久福利影院福利免费_在线观影平台_高清影视资源推荐</title>
+<meta name="description" content="久久福利影院福利免费提供丰富影视资源在线观看，涵盖电影、电视剧、综艺与动漫，高清流畅、分类清晰，为影迷打造舒适便捷的观影体验。">
+<meta name="keywords" content="久久福利影院,福利免费,在线观影,高清影视,影视资源">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b2fd6;
+  --brand-2:#6b5cff;
+  --accent:#ff5c8a;
+  --ink:#15172b;
+  --ink-2:#4a4e6a;
+  --line:#e3e4f0;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --ok:#12a37a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,28,90,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(44px,6vw,80px) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);font-weight:700;text-transform:uppercase;
+  background:rgba(59,47,214,.08);padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+.lead{color:var(--ink-2);max-width:70ch}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:999;outline:2px solid var(--brand)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,247,253,.88);
+  backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:18px;
+  padding:12px 0;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:8px;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav ul{
+  display:flex;gap:6px;list-style:none;margin:0;padding:0;
+  margin-left:auto;flex-wrap:wrap;
+}
+.nav ul a{
+  display:block;padding:8px 12px;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav ul a:hover,.nav ul a:focus-visible{background:rgba(59,47,214,.1);color:var(--brand);outline:none}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+@media(max-width:860px){
+  .nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);flex-direction:column;gap:2px;
+    padding:10px 4vw 16px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    margin-left:0;
+  }
+  .nav ul.open{display:flex}
+  .burger{display:block}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(107,92,255,.22),transparent 60%),
+    radial-gradient(700px 380px at 92% 0%,rgba(255,92,138,.18),transparent 62%),
+    linear-gradient(180deg,#fbfbff,var(--bg));
+  padding:clamp(40px,7vw,86px) 0 clamp(34px,5vw,60px);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);align-items:center}
+.hero h1 span{color:var(--brand)}
+.hero .lead{font-size:1.03rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 22px;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(59,47,214,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(59,47,214,.34)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:rgba(59,47,214,.28)}
+.btn-ghost:hover{background:rgba(59,47,214,.07)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.hero-media:hover img{transform:scale(1.04)}
+.stat-row{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,36px);margin-top:26px}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+
+/* cards / grid */
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:1024px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.g4,.g3,.g2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:0 2px 10px rgba(30,28,90,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(59,47,214,.28)}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.tag{
+  display:inline-block;font-size:.76rem;padding:3px 10px;border-radius:999px;
+  background:rgba(59,47,214,.09);color:var(--brand);font-weight:700;margin-bottom:10px;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;gap:8px;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:9px 16px;font-size:.9rem;min-width:200px;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+@media(max-width:640px){.search-box{margin-left:0;width:100%}.search-box input{flex:1;min-width:0}}
+
+/* film list */
+.film{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.film img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.film .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.film .meta{font-size:.82rem;color:var(--ink-2)}
+.film .row{display:flex;align-items:center;gap:10px;margin-top:auto;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:6px 14px;font-size:.83rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:6px;transition:all .18s;font-weight:600;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:rgba(255,92,138,.12);border-color:var(--accent);color:#d63a68}
+.icon-btn.saved{background:rgba(18,163,122,.12);border-color:var(--ok);color:var(--ok)}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty{display:none;padding:30px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,50px);align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;transition:transform .5s}
+.split figure:hover img{transform:scale(1.05)}
+ul.checks{list-style:none;padding:0;margin:16px 0 0}
+ul.checks li{
+  position:relative;padding-left:30px;margin-bottom:10px;color:var(--ink-2);
+}
+ul.checks li::before{
+  content:"";position:absolute;left:0;top:.55em;width:16px;height:16px;border-radius:50%;
+  background:rgba(59,47,214,.12);
+  box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 8px var(--brand-2);
+}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:16px 18px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .2s;line-height:1}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:16px}
+
+/* quote / notes */
+.note{
+  background:linear-gradient(135deg,rgba(59,47,214,.07),rgba(255,92,138,.07));
+  border:1px solid rgba(59,47,214,.18);border-radius:var(--radius);padding:24px;
+}
+.note p:last-child{margin-bottom:0}
+
+/* footer */
+footer.site{
+  background:#141531;color:#c9cbe4;padding:clamp(40px,5vw,64px) 0 26px;margin-top:20px;
+}
+footer.site a{color:#c9cbe4}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 12px}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer ul li{margin-bottom:8px}
+.foot-bottom{
+  margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.84rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#9295b8;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#141531;color:#fff;padding:11px 20px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:300;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(59,47,214,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>久久福利影院</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlist" aria-label="展开导航菜单">☰ 菜单</button>
+    <ul id="navlist">
+      <li><a href="#intro">平台介绍</a></li>
+      <li><a href="#library">影视资源</a></li>
+      <li><a href="#guide">观影指南</a></li>
+      <li><a href="#review">内容点评</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">在线观影 · 福利免费</span>
+        <h1>久久福利影院，<br>把<span>福利免费</span>的好片时光留给每一位影迷</h1>
+        <p class="lead">久久福利影院以“福利免费”为核心，整理电影、电视剧、综艺与动漫等多元影视资源，界面清爽、分类明确、播放流畅。无论是周末宅家还是通勤碎片时间，都能在久久福利影院找到一部合心意的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览影视资源</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>8,600+</b><span>精选影视条目</span></div>
+          <div class="stat"><b>36</b><span>细分内容频道</span></div>
+          <div class="stat"><b>4K</b><span>高清画质体验</span></div>
+          <div class="stat"><b>7×24</b><span>内容更新维护</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="久久福利影院影厅大屏播放福利免费影视资源的场景" loading="eager" width="1200" height="900">
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section class="section" id="intro">
+    <div class="wrap">
+      <span class="eyebrow">平台介绍</span>
+      <h2>久久福利影院是一个怎样的免费观影平台</h2>
+      <p class="lead">久久福利影院从内容结构出发，把“福利免费”落在可感知的细节上：清晰的分类、可靠的播放体验、贴合观看习惯的片单整理。我们在意的不只是片子有多少，更在意你打开之后能不能很快看到想看的那一部。</p>
+      <div class="grid g3" style="margin-top:26px">
+        <article class="card">
+          <span class="tag">内容结构</span>
+          <h3>多维分类，快速定位</h3>
+          <p>久久福利影院按题材、地区、年份与热度划分频道，福利免费资源集中呈现。用户可以在电影、剧集、综艺、动漫之间自由切换，也能通过标签组合筛选出更贴近个人偏好的作品。</p>
+        </article>
+        <article class="card">
+          <span class="tag">播放体验</span>
+          <h3>稳定流畅的观看路径</h3>
+          <p>从进入详情页到开始播放，路径尽量精简。播放器支持清晰度切换与进度记忆，网络波动时自动调整码率，让久久福利影院的福利免费观影体验保持连贯，减少中途卡顿带来的打断感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">片单运营</span>
+          <h3>主题片单持续更新</h3>
+          <p>围绕节日、类型与热播趋势，久久福利影院会推出主题片单，例如悬疑周、治愈片单、经典重映等。片单把散落的福利免费资源串联起来，帮助用户在没有明确目标时也能快速找到可看内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影视资源 / 筛选 -->
+  <section class="section" id="library" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">影视资源</span>
+      <h2>久久福利影院热门福利免费片单</h2>
+      <p class="lead">以下片单由久久福利影院编辑团队按热度与口碑整理，支持类别筛选与关键词搜索，方便快速找到感兴趣的福利免费影视内容。</p>
+
+      <div class="filter-bar" role="group" aria-label="影视资源筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="movie">电影</button>
+        <button class="chip" data-cat="tv">剧集</button>
+        <button class="chip" data-cat="show">综艺</button>
+        <button class="chip" data-cat="anime">动漫</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名或题材…" aria-label="搜索影视资源">
+        </div>
+      </div>
+
+      <div class="grid g4" id="filmGrid">
+        <article class="card film" data-cat="movie" data-title="雾港追踪">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="电影雾港追踪的悬疑氛围海报画面" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>雾港追踪</h3>
+            <p class="meta">电影 · 悬疑 / 犯罪 · 2026</p>
+            <p>一桩旧案牵出港口城市的隐秘脉络，节奏紧凑，适合喜欢层层推理的观众。</p>
+            <div class="row">
+              <button class="icon-btn like" data-count="1286" aria-label="为雾港追踪点赞">♥ <span>1286</span></button>
+              <button class="icon-btn save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-cat="tv" data-title="长夜有灯">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80" alt="剧集长夜有灯的城市夜景剧照" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>长夜有灯</h3>
+            <p class="meta">剧集 · 都市 / 情感 · 2026</p>
+            <p>以夜班工作者为主线的生活群像剧，在平凡日常中呈现温柔与坚韧两种力量。</p>
+            <div class="row">
+              <button class="icon-btn like" data-count="964" aria-label="为长夜有灯点赞">♥ <span>964</span></button>
+              <button class="icon-btn save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-cat="anime" data-title="星轨少年">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=800&q=80" alt="动漫星轨少年的星空与少年剪影画面" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>星轨少年</h3>
+            <p class="meta">动漫 · 科幻 / 成长 · 2025</p>
+            <p>少年在星际航线中寻找故乡的答案，画面细腻，世界观设定富有想象力。</p>
+            <div class="row">
+              <button class="icon-btn like" data-count="1520" aria-label="为星轨少年点赞">♥ <span>1520</span></button>
+              <button class="icon-btn save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-cat="show" data-title="周末开麦">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="综艺周末开麦的舞台灯光与观众现场" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>周末开麦</h3>
+            <p class="meta">综艺 · 音乐 / 访谈 · 2026</p>
+            <p>音乐人现场演绎与轻松对谈交织，适合在休息日作为背景陪伴型节目观看。</p>
+            <div class="row">
+              <button class="icon-btn like" data-count="742" aria-label="为周末开麦点赞">♥ <span>742</span></button>
+              <button class="icon-btn save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-cat="movie" data-title="山海食记">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="电影山海食记中的餐桌美食场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>山海食记</h3>
+            <p class="meta">电影 · 美食 / 家庭 · 2025</p>
+            <p>以家宴为线索串联三代人的记忆，食物与情感的表达细水长流。</p>
+            <div class="row">
+              <button class="icon-btn like" data-count="1108" aria-label="为山海食记点赞">♥ <span>1108</span></button>
+              <button class="icon-btn save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-cat="tv" data-title="风起长林岸">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="剧集风起长林岸的山川与远行旅人" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>风起长林岸</h3>
+            <p class="meta">剧集 · 古装 / 剧情 · 2025</p>
+            <p>边境小镇的成长与选择，服化道考究，叙事线索清晰，适合慢节奏追剧。</p>
+            <div class="row">
+              <button class="icon-btn like" data-count="1333" aria-label="为风起长林岸点赞">♥ <span>1333</span></button>
+              <button class="icon-btn save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-cat="anime" data-title="纸上航海图">
+          <img src="https://images.unsplash.com/photo-1502691876148-a84978e59af8?auto=format&fit=crop&w=800&q=80" alt="动漫纸上航海图的旧地图与航船插画" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>纸上航海图</h3>
+            <p class="meta">动漫 · 冒险 / 治愈 · 2026</p>
+            <p>手绘风格的海上冒险故事，节奏舒缓，适合亲子共同观看的福利免费内容。</p>
+            <div class="row">
+              <button class="icon-btn like" data-count="688" aria-label="为纸上航海图点赞">♥ <span>688</span></button>
+              <button class="icon-btn save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-cat="show" data-title="城市漫游者">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80" alt="综艺城市漫游者的城市天际线与街景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>城市漫游者</h3>
+            <p class="meta">综艺 · 旅行 / 纪录 · 2026</p>
+            <p>以步行视角探索城市街巷，呈现普通人的生活方式与地道风味。</p>
+            <div class="row">
+              <button class="icon-btn like" data-count="856" aria-label="为城市漫游者点赞">♥ <span>856</span></button>
+              <button class="icon-btn save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的影视资源，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section class="section" id="guide">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1100&q=80" alt="在久久福利影院使用平板观看福利免费影视资源的场景" loading="lazy" width="1100" height="880">
+      </figure>
+      <div>
+        <span class="eyebrow">观影指南</span>
+        <h2>在久久福利影院更舒适地看电影</h2>
+        <p class="lead">好的观影体验来自内容与环境的配合。久久福利影院整理了四个实用建议，帮助你在福利免费资源中获得更专注、更放松的观看状态。</p>
+        <ul class="checks">
+          <li><strong>按时间段选择片长：</strong>工作日晚间适合 45 分钟左右的剧集或综艺，周末整块时间可以留给长片与系列电影。</li>
+          <li><strong>先看标签再看简介：</strong>久久福利影院的标签覆盖题材、地区与节奏，先确认偏好能显著减少选择成本。</li>
+          <li><strong>利用收藏整理片单：</strong>把感兴趣的福利免费内容加入收藏，形成自己的待看列表，避免临时翻找。</li>
+          <li><strong>注意观看节奏：</strong>连续观看时适当休息，调整屏幕亮度与环境光，让眼睛保持舒适。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容点评 -->
+  <section class="section" id="review" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">内容点评</span>
+      <h2>来自久久福利影院编辑团队的近期观察</h2>
+      <p class="lead">我们从近期福利免费影视内容中挑选了几条值得留意的方向，涵盖类型趋势、观众反馈与内容组织方式。</p>
+      <div class="grid g2" style="margin-top:26px">
+        <article class="card">
+          <span class="tag">趋势观察</span>
+          <h3>都市群像与现实题材持续升温</h3>
+          <p>近期都市情感与生活群像类剧集在久久福利影院的播放完成度表现稳定。这类作品不依赖强冲突，更多依靠人物关系与生活细节推进，观众更愿意以“陪伴式”节奏追看，福利免费资源的可及性也降低了试看门槛。</p>
+        </article>
+        <article class="card">
+          <span class="tag">类型观察</span>
+          <h3>悬疑片靠结构取胜</h3>
+          <p>悬疑犯罪片仍是点击率较高的类型之一。观众对叙事结构的敏感度正在提高，线索铺设是否自洽、反转是否合理，成为评价的关键。久久福利影院在片单中增加了按节奏筛选的标签，帮助用户按耐心程度选择作品。</p>
+        </article>
+        <article class="card">
+          <span class="tag">用户反馈</span>
+          <h3>收藏功能使用率明显提高</h3>
+          <p>从近期使用数据看，收藏按钮的点击频次稳步上升。用户更习惯先把片单存下来，再在合适的时间集中观看。久久福利影院因此优化了收藏入口的位置，让福利免费内容的整理动作更顺手。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容组织</span>
+          <h3>主题片单提升发现效率</h3>
+          <p>主题片单的价值在于降低选择焦虑。把同类气质或相似情绪的影片放在一起，观众更容易判断“今晚适不适合看”。久久福利影院计划继续保持片单的更新频率，并增加按季节与节日组织的福利免费专题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于久久福利影院的常见疑问</h2>
+      <p class="lead">以下问题整理了用户在使用久久福利影院福利免费内容时最常提到的几点，供快速参考。</p>
+      <div style="margin-top:24px">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久久福利影院的影视资源如何分类？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台按电影、剧集、综艺、动漫四类主频道组织内容，并叠加题材、地区、年份与热度标签。用户可以通过类别筛选与关键词搜索快速定位，福利免费资源在分类页中集中展示，便于浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">福利免费观影需要注意什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议通过正规入口访问页面，保持浏览器与播放组件为较新版本，以获得更稳定的播放表现。同时注意合理安排观看时长，避免长时间连续用眼。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会保存吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏与点赞状态会在当前浏览会话中保留并即时反馈。你可以把感兴趣的作品先加入收藏，形成自己的待看片单，再按时间安排观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在手机上观看体验如何？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>久久福利影院采用响应式布局，导航可折叠、卡片自适应排列、图片按容器缩放。在手机、平板与桌面端都能保持清晰的阅读与浏览体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈内容问题或建议？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的联系方式提交反馈，说明具体页面与问题描述。我们会按类别整理并跟进，持续优化福利免费内容的呈现与使用体验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系我们 / 结尾 -->
+  <section class="section" id="contact" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="note">
+        <span class="eyebrow">联系我们</span>
+        <h2>和久久福利影院一起完善观影体验</h2>
+        <p>如果你对久久福利影院的内容分类、片单组织或页面体验有想法，欢迎通过下方邮箱与我们联系。我们重视每一条来自影迷的反馈，也会把有代表性的建议纳入后续优化。久久福利影院希望把福利免费的内容做成一份可持续、可回访的片单。</p>
+        <p style="margin-bottom:0">邮箱：hello@jiujiuvod.example　｜　内容合作：partner@jiujiuvod.example　｜　反馈受理：周一至周日 9:00–21:00</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>久久福利影院</h4>
+        <p style="font-size:.9rem;color:#9295b8">久久福利影院专注福利免费影视内容的整理与呈现，通过清晰分类与主题片单，帮助影迷更轻松地找到想看的作品。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#library">影视资源</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#library">电影片单</a></li>
+          <li><a href="#library">剧集专区</a></li>
+          <li><a href="#library">综艺动漫</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#review">内容点评</a></li>
+          <li><a href="#contact">联系反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久久福利影院 · 福利免费观影内容整理</span>
+      <span>页面内容为品牌展示用途 · 关键词：久久福利影院 福利免费</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久久福利影院",
+  "url":"https://www.jiujiuvod.example/",
+  "inLanguage":"zh-CN",
+  "description":"久久福利影院提供电影、剧集、综艺与动漫等福利免费影视资源，分类清晰、播放流畅。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiujiuvod.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"久久福利影院",
+    "email":"hello@jiujiuvod.example"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var navlist=document.getElementById('navlist');
+  burger.addEventListener('click',function(){
+    var open=navlist.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  navlist.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=860){
+      navlist.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 点赞 + 收藏
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏片单':'已移出收藏');
+    });
+  });
+
+  // 标签筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film'));
+  var empty=document.getElementById('emptyState');
+  var searchInput=document.getElementById('searchInput');
+  var currentCat='all',currentKw='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      var title=(card.dataset.title||'')+card.textContent;
+      var kwOk=!currentKw||title.toLowerCase().indexOf(currentKw)>-1;
+      var ok=catOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',function(){
+    currentKw=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
